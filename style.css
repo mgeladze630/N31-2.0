@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    position: relative;
+    font-family: "Open Sans", sans-serif;
+}
+
+/*#1A3263*/
+/*#547792*/
+/*#FAB95B*/
+/*#E8E2DB*/
+
+body {
+    background-color:#E8E2DB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #fda085;
+}
+
+.add-btn {
+    padding: 12px 20px;
+    background-color: #fda085;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #e68a6f;
+}
+
+
+#todo-list li {
+    list-style: none;
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#todo-list li button {
+    width: 80px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-left: 6px;
+}
+
+
+#todo-list li button:first-of-type {
+    background-color: #4CAF50;
+}
+
+#todo-list li button:first-of-type:hover {
+    background-color: #3e8e41;
+}
+
+
+#todo-list li button:last-of-type {
+    background-color: #e74c3c;
+}
+
+#todo-list li button:last-of-type:hover {
+    background-color: #c0392b;
+}
